@@ -17,7 +17,7 @@ def main() -> None:
         "--cascade",
         action="store_true",
         help="screen with a local classifier first; call Jev only when it is unsure "
-        "(needs: pip install 'jev-guard[local]')",
+        "(needs: pip install 'jevguard-llm[local]')",
     )
     args = parser.parse_args()
     prompt = " ".join(args.prompt)

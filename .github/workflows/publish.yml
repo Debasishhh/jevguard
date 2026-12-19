@@ -2,7 +2,7 @@ name: publish
 
 # Push a tag like v0.2.0 to build and publish to PyPI. Uses PyPI trusted
 # publishing (OIDC): no API token is stored in the repo. One-time setup on
-# pypi.org: add a pending publisher for project "jev-guard", owner Debasishhh,
+# pypi.org: add a pending publisher for project "jevguard-llm", owner Debasishhh,
 # repo jevguard, workflow publish.yml, environment pypi.
 on:
   push:

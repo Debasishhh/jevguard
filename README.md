@@ -3,7 +3,7 @@
 [![tests](https://github.com/Debasishhh/jevguard/actions/workflows/test.yml/badge.svg)](https://github.com/Debasishhh/jevguard/actions/workflows/test.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
-[![PyPI](https://img.shields.io/pypi/v/jev-guard)](https://pypi.org/project/jev-guard/)
+[![PyPI](https://img.shields.io/pypi/v/jevguard-llm)](https://pypi.org/project/jevguard-llm/)
 [![demo](https://img.shields.io/badge/%F0%9F%A4%97%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/parzival2024/jevguard)
 
 A guardrail firewall for LLM apps. Screens a prompt for jailbreak attempts,
@@ -44,9 +44,9 @@ jevguard asks that narrow question directly instead.
 ## Install
 
 ```bash
-pip install jev-guard             # Jev only
-pip install "jev-guard[local]"    # + cascade mode (local classifier, pulls in torch)
-export TYPESAFE_API_KEY=...       # get one at console.typesafe.ai
+pip install jevguard-llm               # Jev only
+pip install "jevguard-llm[local]"      # + cascade mode (local classifier, pulls in torch)
+export TYPESAFE_API_KEY=...            # get one at console.typesafe.ai
 ```
 
 From source: `pip install -e ".[benchmark,dev]"` and `cp .env.example .env`.

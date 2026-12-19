@@ -248,7 +248,7 @@ def write_chart(rows, path, tag):
     try:
         import matplotlib.pyplot as plt
     except ImportError:
-        print("matplotlib not installed, skipping chart (pip install 'jev-guard[benchmark]')")
+        print("matplotlib not installed, skipping chart (pip install 'jevguard-llm[benchmark]')")
         return
 
     fig, ax = plt.subplots(figsize=(8, 5))

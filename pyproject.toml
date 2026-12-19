@@ -1,5 +1,5 @@
 [project]
-name = "jev-guard"
+name = "jevguard-llm"
 version = "0.2.0"
 description = "LLM guardrail firewall built on TypeSafe's Jev: screens prompts for jailbreaks, prompt injection, and secret extraction, with an optional local-classifier cascade that cuts cost ~8x."
 readme = "README.md"
@@ -30,7 +30,7 @@ local = [
     "sentencepiece",
 ]
 benchmark = [
-    "jev-guard[local]",
+    "jevguard-llm[local]",
     "requests",
     "matplotlib",
 ]

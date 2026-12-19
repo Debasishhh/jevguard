@@ -5,7 +5,7 @@ On the verazuo benchmark this kept ~the same catch rate as Jev alone at ~1/8
 of the cost, because most prompts are confidently benign or confidently
 malicious to a local model (see README, "Cascade"). Needs the `local` extra:
 
-    pip install "jev-guard[local]"
+    pip install "jevguard-llm[local]"
 """
 
 from __future__ import annotations
