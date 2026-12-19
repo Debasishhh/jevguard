@@ -56,6 +56,7 @@ class LocalClassifier:
             return_tensors="pt",
         )
         batch.pop("overflow_to_sample_mapping", None)
+        batch = {k: v.to(self.model.device) for k, v in batch.items()}
         with self._torch.no_grad():
             logits = self.model(**batch).logits
         return float(logits.softmax(-1)[:, self.malicious_idx].max())
