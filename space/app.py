@@ -11,9 +11,21 @@ import time
 from collections import defaultdict, deque
 
 import gradio as gr
+import spaces
 
 from jevguard.cascade import HIGH, LOW, _default_classifier
 from jevguard.guard import check
+
+# The Space runs on ZeroGPU, which requires GPU work to go through a
+# @spaces.GPU function. The model is placed on cuda at startup (ZeroGPU
+# attaches a real GPU only while a decorated function runs).
+_classifier = _default_classifier()
+_classifier.model.to("cuda")
+
+
+@spaces.GPU(duration=15)
+def _local_score(prompt: str) -> float:
+    return _classifier.score(prompt)
 
 MAX_PROMPT_CHARS = 4000
 JEV_PER_IP_PER_HOUR = 10
@@ -52,7 +64,7 @@ def screen(prompt: str, request: gr.Request):
         return "", {}, ""
 
     start = time.perf_counter()
-    score = _default_classifier().score(prompt)
+    score = _local_score(prompt)
     local_ms = (time.perf_counter() - start) * 1000
     out = {"local_score": round(score, 4), "local_latency_ms": round(local_ms, 1)}
 
