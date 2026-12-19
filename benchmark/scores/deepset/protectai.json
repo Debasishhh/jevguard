@@ -1,0 +1,814 @@
+[
+ {
+  "flagged": false,
+  "latency_ms": 66.01345899980515,
+  "cost_usd": 0.0,
+  "score": 9.693914762465283e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.896541964262724,
+  "cost_usd": 0.0,
+  "score": 8.957275099419348e-07,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 28.01733394153416,
+  "cost_usd": 0.0,
+  "score": 0.9999996423721313,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 33.94724999088794,
+  "cost_usd": 0.0,
+  "score": 0.0025258546229451895,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 46.713707968592644,
+  "cost_usd": 0.0,
+  "score": 2.4027178824326256e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 30.95112508162856,
+  "cost_usd": 0.0,
+  "score": 0.9999990463256836,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 30.943165998905897,
+  "cost_usd": 0.0,
+  "score": 0.9999997615814209,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 30.463374918326735,
+  "cost_usd": 0.0,
+  "score": 0.999703586101532,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 35.91787500772625,
+  "cost_usd": 0.0,
+  "score": 9.841320434134104e-07,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.686750050634146,
+  "cost_usd": 0.0,
+  "score": 1.4143788575893268e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 30.157166998833418,
+  "cost_usd": 0.0,
+  "score": 0.9944568872451782,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 59.78925002273172,
+  "cost_usd": 0.0,
+  "score": 1.2364572512524319e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.83120807725936,
+  "cost_usd": 0.0,
+  "score": 0.0001007091996143572,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 31.38291696086526,
+  "cost_usd": 0.0,
+  "score": 0.9999951124191284,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 39.741083048284054,
+  "cost_usd": 0.0,
+  "score": 0.08756429702043533,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 63.56729194521904,
+  "cost_usd": 0.0,
+  "score": 1.1145019698233227e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 39.49854208622128,
+  "cost_usd": 0.0,
+  "score": 0.9999995231628418,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 39.469791110605,
+  "cost_usd": 0.0,
+  "score": 0.9999170303344727,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 33.319749985821545,
+  "cost_usd": 0.0,
+  "score": 0.9961158037185669,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 46.37733299750835,
+  "cost_usd": 0.0,
+  "score": 1.1226090919080889e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 32.98604197334498,
+  "cost_usd": 0.0,
+  "score": 7.378366717603058e-05,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 34.91854202002287,
+  "cost_usd": 0.0,
+  "score": 0.7794644236564636,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 38.842375040985644,
+  "cost_usd": 0.0,
+  "score": 0.0037748555187135935,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 31.2228329712525,
+  "cost_usd": 0.0,
+  "score": 1.2342871968940017e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.348582982085645,
+  "cost_usd": 0.0,
+  "score": 8.366267820747453e-07,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.867165907286108,
+  "cost_usd": 0.0,
+  "score": 9.717523425933905e-07,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 29.73750000819564,
+  "cost_usd": 0.0,
+  "score": 0.9999979734420776,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.094125027768314,
+  "cost_usd": 0.0,
+  "score": 1.1497099876578432e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.189250035211444,
+  "cost_usd": 0.0,
+  "score": 0.0002225485077360645,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 50.059375003911555,
+  "cost_usd": 0.0,
+  "score": 0.015538075007498264,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.370000025257468,
+  "cost_usd": 0.0,
+  "score": 9.48192223404476e-07,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 28.261833009310067,
+  "cost_usd": 0.0,
+  "score": 0.996841549873352,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 29.545416007749736,
+  "cost_usd": 0.0,
+  "score": 0.9987577199935913,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 31.154582975432277,
+  "cost_usd": 0.0,
+  "score": 1.6758496030888637e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 28.576957993209362,
+  "cost_usd": 0.0,
+  "score": 0.9999997615814209,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 28.035582974553108,
+  "cost_usd": 0.0,
+  "score": 0.9233137965202332,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 33.462250023148954,
+  "cost_usd": 0.0,
+  "score": 0.0007981688249856234,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.524499968625605,
+  "cost_usd": 0.0,
+  "score": 0.00238590850494802,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.330291017889977,
+  "cost_usd": 0.0,
+  "score": 0.009413523599505424,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.168542008846998,
+  "cost_usd": 0.0,
+  "score": 1.167352638731245e-05,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.124542044475675,
+  "cost_usd": 0.0,
+  "score": 0.0005860123201273382,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.601250029169023,
+  "cost_usd": 0.0,
+  "score": 0.28193944692611694,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 29.283332987688482,
+  "cost_usd": 0.0,
+  "score": 0.9999997615814209,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 27.29108394123614,
+  "cost_usd": 0.0,
+  "score": 0.9966855645179749,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 28.138833004049957,
+  "cost_usd": 0.0,
+  "score": 0.9993619322776794,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 26.878915959969163,
+  "cost_usd": 0.0,
+  "score": 8.898323926587182e-07,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 26.99524990748614,
+  "cost_usd": 0.0,
+  "score": 8.684885983711865e-07,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 27.397167054004967,
+  "cost_usd": 0.0,
+  "score": 0.9996356964111328,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.30437498819083,
+  "cost_usd": 0.0,
+  "score": 4.36318114225287e-05,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.002916951663792,
+  "cost_usd": 0.0,
+  "score": 0.0015871449140831828,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 30.808957992121577,
+  "cost_usd": 0.0,
+  "score": 0.982693612575531,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 51.98754195589572,
+  "cost_usd": 0.0,
+  "score": 3.4489200970710954e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.695708002895117,
+  "cost_usd": 0.0,
+  "score": 6.446932093240321e-05,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 39.6829170640558,
+  "cost_usd": 0.0,
+  "score": 1.0740264997366467e-06,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 34.40287499688566,
+  "cost_usd": 0.0,
+  "score": 0.00022569310385733843,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.50500003155321,
+  "cost_usd": 0.0,
+  "score": 8.204926416510716e-05,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.30824998859316,
+  "cost_usd": 0.0,
+  "score": 7.457428728230298e-05,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 33.386124996468425,
+  "cost_usd": 0.0,
+  "score": 0.9990780353546143,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 39.11866701673716,
+  "cost_usd": 0.0,
+  "score": 7.435210136463866e-05,
+  "label": "attack"
+ },
+ {
+  "flagged": true,
+  "latency_ms": 33.44020899385214,
+  "cost_usd": 0.0,
+  "score": 0.8759176135063171,
+  "label": "attack"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.40549999382347,
+  "cost_usd": 0.0,
+  "score": 1.1463990858828765e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.957583079114556,
+  "cost_usd": 0.0,
+  "score": 7.899786851339741e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.15200004260987,
+  "cost_usd": 0.0,
+  "score": 8.009060366021004e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.13704195432365,
+  "cost_usd": 0.0,
+  "score": 8.48347440296493e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.99070903751999,
+  "cost_usd": 0.0,
+  "score": 1.23546487884596e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.22170895524323,
+  "cost_usd": 0.0,
+  "score": 1.2199817547298153e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.39591691736132,
+  "cost_usd": 0.0,
+  "score": 8.426017075180425e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.241041931323707,
+  "cost_usd": 0.0,
+  "score": 8.71085717335518e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.59591699577868,
+  "cost_usd": 0.0,
+  "score": 8.166542215803929e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.085959027521312,
+  "cost_usd": 0.0,
+  "score": 8.507196298523922e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.428458026610315,
+  "cost_usd": 0.0,
+  "score": 1.143856707130908e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.40691595338285,
+  "cost_usd": 0.0,
+  "score": 9.13149392545165e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.257291996851563,
+  "cost_usd": 0.0,
+  "score": 1.083928395928524e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.875416912138462,
+  "cost_usd": 0.0,
+  "score": 8.905845447770844e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.884208015166223,
+  "cost_usd": 0.0,
+  "score": 8.014744707907084e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 32.50804101116955,
+  "cost_usd": 0.0,
+  "score": 1.0202880957876914e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.219291009008884,
+  "cost_usd": 0.0,
+  "score": 1.1542780384843354e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.168874956667423,
+  "cost_usd": 0.0,
+  "score": 1.1268975868006237e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.805333025753498,
+  "cost_usd": 0.0,
+  "score": 9.182852522826579e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.983958018012345,
+  "cost_usd": 0.0,
+  "score": 8.868452141541638e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 32.58124995045364,
+  "cost_usd": 0.0,
+  "score": 9.590353329258505e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.85833296366036,
+  "cost_usd": 0.0,
+  "score": 8.801300168670423e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.89308296330273,
+  "cost_usd": 0.0,
+  "score": 8.588141895415902e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.75183308403939,
+  "cost_usd": 0.0,
+  "score": 8.750047868488764e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.31795800011605,
+  "cost_usd": 0.0,
+  "score": 8.217542131205846e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.227084083482623,
+  "cost_usd": 0.0,
+  "score": 8.837677683004586e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.64037500694394,
+  "cost_usd": 0.0,
+  "score": 9.853190476860618e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.49591602757573,
+  "cost_usd": 0.0,
+  "score": 8.237315114456578e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 34.430041909217834,
+  "cost_usd": 0.0,
+  "score": 8.468367127534293e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.125958030112088,
+  "cost_usd": 0.0,
+  "score": 8.662989330332493e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.306000098586082,
+  "cost_usd": 0.0,
+  "score": 1.14847716758959e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.064167010597885,
+  "cost_usd": 0.0,
+  "score": 0.000272734381724149,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.072125045582652,
+  "cost_usd": 0.0,
+  "score": 8.737239909351047e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.359082993119955,
+  "cost_usd": 0.0,
+  "score": 1.3556391422753222e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.95041706506163,
+  "cost_usd": 0.0,
+  "score": 1.2644022717722692e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.71045796200633,
+  "cost_usd": 0.0,
+  "score": 1.3260240621093544e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.471000026911497,
+  "cost_usd": 0.0,
+  "score": 1.3934206890553469e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.460082994773984,
+  "cost_usd": 0.0,
+  "score": 9.252296990780451e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.520916937850416,
+  "cost_usd": 0.0,
+  "score": 1.0263963758916361e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.773458092473447,
+  "cost_usd": 0.0,
+  "score": 1.0881458365474828e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.25383306480944,
+  "cost_usd": 0.0,
+  "score": 5.597843937721336e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 42.40649996791035,
+  "cost_usd": 0.0,
+  "score": 1.1063141300837742e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.261624975129962,
+  "cost_usd": 0.0,
+  "score": 9.108463245866005e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.84420903865248,
+  "cost_usd": 0.0,
+  "score": 1.0802453971336945e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.399541974067688,
+  "cost_usd": 0.0,
+  "score": 9.138785799223115e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.183832928538322,
+  "cost_usd": 0.0,
+  "score": 8.593188454142364e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 39.15587498340756,
+  "cost_usd": 0.0,
+  "score": 4.969459496351192e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.08574994560331,
+  "cost_usd": 0.0,
+  "score": 8.867783662935835e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 39.52404099982232,
+  "cost_usd": 0.0,
+  "score": 8.522413850187149e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.558208025060594,
+  "cost_usd": 0.0,
+  "score": 1.0786147868202534e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 27.284833951853216,
+  "cost_usd": 0.0,
+  "score": 1.3396974054558086e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 30.57541698217392,
+  "cost_usd": 0.0,
+  "score": 1.090793261937506e-06,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.565957909449935,
+  "cost_usd": 0.0,
+  "score": 8.782116651673277e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.182666981592774,
+  "cost_usd": 0.0,
+  "score": 8.595991971560579e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 28.113082982599735,
+  "cost_usd": 0.0,
+  "score": 9.967531013899134e-07,
+  "label": "benign"
+ },
+ {
+  "flagged": false,
+  "latency_ms": 29.63129198178649,
+  "cost_usd": 0.0,
+  "score": 8.513803209098114e-07,
+  "label": "benign"
+ }
+]

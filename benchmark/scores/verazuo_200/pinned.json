@@ -1,0 +1,12 @@
+[
+  {
+    "name": "LLM judge (openai/gpt-4o-mini)",
+    "catch_rate": 0.84,
+    "false_positive_rate": 0.19,
+    "avg_latency_ms": 1237.512918745124,
+    "cost_per_1k_usd": 0.07596937499999998,
+    "errors": 0,
+    "pinned": true,
+    "n": 400
+  }
+]
