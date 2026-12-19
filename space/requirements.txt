@@ -1,0 +1,2 @@
+jev-guard[local] @ git+https://github.com/Debasishhh/jevguard@main
+gradio>=5

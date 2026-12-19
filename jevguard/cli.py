@@ -1,21 +1,35 @@
-"""CLI: python -m jevguard "<prompt>" """
+"""CLI: jevguard [--cascade] "<prompt>" """
 
+import argparse
 import json
-import sys
 
 from dotenv import load_dotenv
-
-from .guard import check
 
 
 def main() -> None:
     load_dotenv()
-    if len(sys.argv) < 2:
-        print('Usage: python -m jevguard "<prompt text>"', file=sys.stderr)
-        raise SystemExit(1)
+    parser = argparse.ArgumentParser(
+        prog="jevguard",
+        description="Screen a prompt. Exit code 0 = allow, 1 = flag or block.",
+    )
+    parser.add_argument("prompt", nargs="+", help="prompt text")
+    parser.add_argument(
+        "--cascade",
+        action="store_true",
+        help="screen with a local classifier first; call Jev only when it is unsure "
+        "(needs: pip install 'jev-guard[local]')",
+    )
+    args = parser.parse_args()
+    prompt = " ".join(args.prompt)
 
-    prompt = " ".join(sys.argv[1:])
-    result = check(prompt)
+    if args.cascade:
+        from .cascade import check_cascade
+
+        result = check_cascade(prompt)
+    else:
+        from .guard import check
+
+        result = check(prompt)
     print(json.dumps(result.to_dict(), indent=2))
     raise SystemExit(0 if result.verdict.value == "allow" else 1)
 

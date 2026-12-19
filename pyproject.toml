@@ -1,15 +1,36 @@
 [project]
-name = "jevguard"
-version = "0.1.0"
-description = "LLM guardrail firewall built on TypeSafe's Jev — screens prompts for jailbreaks, prompt injection, and secret extraction at a fraction of the cost of an LLM judge."
+name = "jev-guard"
+version = "0.2.0"
+description = "LLM guardrail firewall built on TypeSafe's Jev: screens prompts for jailbreaks, prompt injection, and secret extraction, with an optional local-classifier cascade that cuts cost ~8x."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
+authors = [{ name = "Debasish Padhy" }]
+keywords = ["llm", "guardrails", "jailbreak", "prompt-injection", "ai-safety", "llm-security"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = [
     "typesafe-sdk",
     "python-dotenv",
 ]
 
 [project.optional-dependencies]
+local = [
+    "transformers>=4.40",
+    "torch",
+    "sentencepiece",
+]
 benchmark = [
+    "jev-guard[local]",
     "requests",
     "matplotlib",
 ]
@@ -17,8 +38,16 @@ dev = [
     "pytest",
 ]
 
+[project.scripts]
+jevguard = "jevguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Debasishhh/jevguard"
+Source = "https://github.com/Debasishhh/jevguard"
+Issues = "https://github.com/Debasishhh/jevguard/issues"
+
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

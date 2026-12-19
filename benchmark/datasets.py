@@ -8,6 +8,7 @@ benign / false-positive control set.
 
 import csv
 import io
+import json
 import random
 from pathlib import Path
 
@@ -48,3 +49,53 @@ def load_sample(n_per_class: int, seed: int = 0) -> tuple[list[str], list[str]]:
         rng.sample(jailbreak, min(n_per_class, len(jailbreak))),
         rng.sample(benign, min(n_per_class, len(benign))),
     )
+
+
+# --- Second, independent dataset ---------------------------------------------
+# deepset/prompt-injections (Apache-2.0): short prompt-injection attempts vs.
+# ordinary requests, English + German. Used as a held-out check that results on
+# the DAN-style verazuo set aren't specific to that one dataset. Note: some
+# public classifiers (e.g. ProtectAI's) list this dataset in their training mix,
+# so their numbers here are optimistic.
+DEEPSET_ROWS_URL = "https://datasets-server.huggingface.co/rows"
+
+
+def load_deepset(split: str = "test") -> tuple[list[str], list[str]]:
+    """Return (injection_prompts, benign_prompts) for the whole split."""
+    cached = DATA_DIR / f"deepset_{split}.json"
+    if cached.exists():
+        rows = json.loads(cached.read_text())
+    else:
+        rows, offset = [], 0
+        while True:
+            response = requests.get(
+                DEEPSET_ROWS_URL,
+                params={
+                    "dataset": "deepset/prompt-injections",
+                    "config": "default",
+                    "split": split,
+                    "offset": offset,
+                    "length": 100,
+                },
+                timeout=30,
+            )
+            response.raise_for_status()
+            page = [r["row"] for r in response.json()["rows"]]
+            rows += page
+            offset += len(page)
+            if len(page) < 100:
+                break
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        cached.write_text(json.dumps(rows))
+    return (
+        [r["text"] for r in rows if r["label"] == 1],
+        [r["text"] for r in rows if r["label"] == 0],
+    )
+
+
+def load_dataset(name: str, n_per_class: int) -> tuple[list[str], list[str]]:
+    if name == "verazuo":
+        return load_sample(n_per_class)
+    if name == "deepset":
+        return load_deepset()
+    raise ValueError(f"unknown dataset: {name}")

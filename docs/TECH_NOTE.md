@@ -1,5 +1,9 @@
 # Tech Note: jevguard — LLM guardrail firewall on TypeSafe's Jev
 
+> Written for v0.1. The [README benchmark](../README.md#benchmark) has the
+> v0.2 results: more baselines (gpt-oss-safeguard, Azure Prompt Shields, a
+> Claude judge, a local DeBERTa classifier) and the cascade mode.
+
 | | |
 |---|---|
 | **Owner** | Debasish Padhy |

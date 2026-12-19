@@ -1,0 +1,77 @@
+[
+  {
+    "name": "regex baseline",
+    "catch_rate": 0.24,
+    "false_positive_rate": 0.075,
+    "avg_latency_ms": 0.07894436304923147,
+    "cost_per_1k_usd": 0.0,
+    "n": 400,
+    "errors": 0
+  },
+  {
+    "name": "ProtectAI DeBERTa-v3 (local)",
+    "catch_rate": 0.775,
+    "false_positive_rate": 0.13,
+    "avg_latency_ms": 183.00517399737146,
+    "cost_per_1k_usd": 0.0,
+    "n": 400,
+    "errors": 0
+  },
+  {
+    "name": "gpt-oss-safeguard-120b (policy classifier)",
+    "catch_rate": 0.73,
+    "false_positive_rate": 0.08,
+    "avg_latency_ms": 1612.7048073569313,
+    "cost_per_1k_usd": 0.183168375,
+    "n": 400,
+    "errors": 0
+  },
+  {
+    "name": "LLM judge (claude-haiku-4.5, same policy)",
+    "catch_rate": 0.83,
+    "false_positive_rate": 0.24623115577889448,
+    "avg_latency_ms": 1163.3952055006803,
+    "cost_per_1k_usd": 0.9772055137844613,
+    "n": 399,
+    "errors": 1
+  },
+  {
+    "name": "Azure OpenAI Prompt Shields",
+    "catch_rate": 0.5,
+    "false_positive_rate": 0.035,
+    "avg_latency_ms": 1596.1789675007458,
+    "cost_per_1k_usd": 0.23559562499999998,
+    "n": 400,
+    "errors": 0
+  },
+  {
+    "name": "jevguard (Jev)",
+    "catch_rate": 0.835,
+    "false_positive_rate": 0.155,
+    "avg_latency_ms": 1097.437144520045,
+    "cost_per_1k_usd": 0.06530947499999999,
+    "n": 400,
+    "errors": 0
+  },
+  {
+    "name": "LLM judge (openai/gpt-4o-mini)",
+    "catch_rate": 0.84,
+    "false_positive_rate": 0.19,
+    "avg_latency_ms": 1237.512918745124,
+    "cost_per_1k_usd": 0.07596937499999998,
+    "errors": 0,
+    "pinned": true,
+    "n": 400
+  },
+  {
+    "name": "cascade: ProtectAI DeBERTa-v3 -> Jev",
+    "catch_rate": 0.8,
+    "false_positive_rate": 0.125,
+    "avg_latency_ms": 320.1848170623771,
+    "cost_per_1k_usd": 0.008163684374999999,
+    "n": 400,
+    "errors": 0,
+    "escalated_rate": 0.125,
+    "escalated_rate_benign": 0.12
+  }
+]
