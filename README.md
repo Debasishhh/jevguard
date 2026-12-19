@@ -4,6 +4,7 @@
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 [![PyPI](https://img.shields.io/pypi/v/jev-guard)](https://pypi.org/project/jev-guard/)
+[![demo](https://img.shields.io/badge/%F0%9F%A4%97%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/parzival2024/jevguard)
 
 A guardrail firewall for LLM apps. Screens a prompt for jailbreak attempts,
 prompt injection, and requests for secrets/credentials, and rates the severity
@@ -283,7 +284,9 @@ Prompt Shields), `HF_TOKEN` (Prompt Guard 2).
 
 ## Demo
 
-`space/` is a Hugging Face Space (Gradio) running cascade mode: the local
+**Try it: [huggingface.co/spaces/parzival2024/jevguard](https://huggingface.co/spaces/parzival2024/jevguard)**
+
+`space/` is the Hugging Face Space (Gradio) running cascade mode: the local
 classifier is free, and Jev calls are capped per visitor and per day so a
 public demo can't run up the bill.
 
